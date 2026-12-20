@@ -30,13 +30,11 @@ These topology images showcase the logical view of the networks I built from day
 ## How to Deploy / Reproduce
 See the [configurations](./configs/) folder for the respective command's/device's settings used on each day
 
-<!--## Key Findings / Results
-[What did you discover or build? Include a screenshot or table.]
+Key Findings / Results
+See my list of [key findings](key-findings.md), broken down by each day.
 
 ## What I Learned
-•	What almost didn't work, and how did you figure out the fix?
-•	What assumption did you have going in that turned out to be wrong?
-•	If you explained this lesson to someone earlier in their journey, what would you tell them?
+See my document containing [lessons learned](lessons-learned.md), broken down by each day.
 
-## What I'd Improve
+<!--## What I'd Improve
 [Be specific. This section is read closely by hiring managers.]-->
