@@ -4,7 +4,7 @@
 This project documents my journey in building (and testing) a secure network. I built this to showcase the skills and knowledge I have learned thus far in my time in the Cybersecurity with AI Tools program at Per Scholas regarding networking.
 
 ## Topologies
-![Topology for Day 1](topology/Day-1.png)
+![Topology for Day 1](topology/Day-.png)
 ![Topology for Day 2](topology/Day-2.png)
 ![Topology for Day 3](topology/Day-3.png)
 ![Topology for Day 4](topology/Day-4.png)
