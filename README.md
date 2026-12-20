@@ -4,12 +4,23 @@
 This project documents my journey in building (and testing) a secure network. I built this to showcase the skills and knowledge I have learned thus far in my time in the Cybersecurity with AI Tools program at Per Scholas regarding networking.
 
 ## Topologies
+These topology images showcase the logical view of the networks I built from days 1 to day 4. This allows the reader to see the chronological progress I made on building this secure network in a visual format.
+
 ![Topology for Day 1](topology/Day-1.png)
+
+The topology depicted above is my day 1 build of the initial network. Day 1 purpose: setting up initial router configuration management and securing remote access.
+
 ![Topology for Day 2](topology/Day-2.png)
+
+The topology depicted above is my day 2 build of the network, adding: AAA-Srv, RADIUS-Srv and the Staff LAN on G0/0/1. Day 2 purpose: centralizing router logins and comparing a host firewall with a network ACL. Then writing, placing, and editing ACLs.
+
 ![Topology for Day 3](topology/Day-3.png)
+
+The topology depicted above is my day 3 build of the network, adding: an Edge-FW between Corp-R1 and an outside network with a web server and an attacker PC. Day 3 purpose: seeing the danger (outside
+hosts can reach inside), trying a stateless fix with an ACL, building a stateful zone-based policy (ZPF) firewall, then publishing one inside server to the outside (for testing purposes).
+
 ![Topology for Day 4](topology/Day-4.png) TBA
 
-These topology images showcase the logical view of the networks I built from days 1 to day 4. This allows the reader to see the chronological progress I made on building this secure network in a visual format.
 
 ## Technologies Used
 - Cisco Packet Tracer
