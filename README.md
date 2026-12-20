@@ -28,7 +28,7 @@ These topology images showcase the logical view of the networks I built from day
 - Switching on an intrusion prevention signature, and classification of the alerts I created
 
 ## How to Deploy / Reproduce
-See ``scripts-day#/`` for the respective command's/device's settings used on each day
+See the [scripts](./scripts/) folder for the respective command's/device's settings used on each day
 
 <!--## Key Findings / Results
 [What did you discover or build? Include a screenshot or table.]
