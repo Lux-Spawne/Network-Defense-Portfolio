@@ -1,7 +1,7 @@
 # Network-Defense-Portfolio
 
 ## Overview
-This project documents my journey in building (and testing) a secure network. I built this to showcase the skills and knowledge I have learned thus far in my time in the Cybersecurity with AI Tools program at Per Scholas regarding networking.
+This project documents my journey in building (and testing) a secure network. I built this with the main purpose of showing that I understand the networking concepts I've learned in my time so far in the Cybersecurity with AI Tools program at Per Scholas, while displaying it in a manner that allows you, the reader, to see my hands-on work.
 
 ## Topologies
 The topology images will showcase the logical view of the networks I build from days 1 to day 4. This allows the reader to see the chronological progress I will make on building the secure network in a visual format. In the [topology folder](topology/) you can find images of the initial topology before device configurations if interested.
