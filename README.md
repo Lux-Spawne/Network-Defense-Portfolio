@@ -4,9 +4,9 @@
 This project documents my journey in building (and testing) a secure network. I built this to showcase the skills and knowledge I have learned thus far in my time in the Cybersecurity with AI Tools program at Per Scholas regarding networking.
 
 ## Topologies
-These topology images showcase the logical view of the networks I built from days 1 to day 4. This allows the reader to see the chronological progress I made on building this secure network in a visual format.
+The topology images will showcase the logical view of the networks I build from days 1 to day 4. This allows the reader to see the chronological progress I will make on building the secure network in a visual format.
 
-![Topology for Day 1](topology/Day-1.png)
+<!--![Topology for Day 1](topology/Day-1.png)
 
 The topology depicted above is my day 1 build of the initial network. Day 1 purpose: setting up initial router configuration management and securing remote access.
 
@@ -19,7 +19,7 @@ The topology depicted above is my day 2 build of the network, adding: AAA-Srv, R
 The topology depicted above is my day 3 build of the network, adding: an Edge-FW between Corp-R1 and an outside network with a web server and an attacker PC. Day 3 purpose: seeing the danger (outside
 hosts can reach inside), trying a stateless fix with an ACL, building a stateful zone-based policy (ZPF) firewall, then publishing one inside server to the outside (for testing purposes).
 
-![Topology for Day 4](topology/Day-4.png) TBA
+![Topology for Day 4](topology/Day-4.png) TBA-->
 
 
 ## Technologies Used
@@ -27,7 +27,7 @@ hosts can reach inside), trying a stateless fix with an ACL, building a stateful
 <!--- [Tool 2]
 - [Tool 3]-->
 
-## What This Project Demonstrates
+## What This Project Will Demonstrate
 - Configuration management on a router
 - Testing the difference in utilizing SSH over Telnet
 - Centralizing logins with TACACS+ and RADIUS
@@ -39,13 +39,13 @@ hosts can reach inside), trying a stateless fix with an ACL, building a stateful
 - Switching on an intrusion prevention signature, and classification of the alerts I created
 
 ## How to Deploy / Reproduce
-See the [configurations](./configs/) folder for the respective command's/device's settings used on each day
+See the [configurations](./configs/) folder for the respective command's/device's settings used on each day. (to-be-updated)
 
 Key Findings / Results
-See my list of [key findings](key-findings.md), broken down by each day.
+See my list of [key findings](key-findings.md), broken down by each day. (to-be-updated)
 
 ## What I Learned
-See my document containing [lessons learned](lessons-learned.md), broken down by each day.
+See my document containing [lessons learned](lessons-learned.md), broken down by each day. (to-be-updated)
 
-<!--## What I'd Improve
-[Be specific. This section is read closely by hiring managers.]-->
+## What I'd Improve
+This section will be used to note down things that I would improve in my thinking processes or handling of certain situations.
