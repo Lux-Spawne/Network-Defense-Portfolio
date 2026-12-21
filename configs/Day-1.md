@@ -52,3 +52,19 @@ Below are screenshots of these configurations.
 
 ![Day 1 Backup-Srv Configs](./day-1-backup-srv-config.png)
 ![Day 1 Backup-Srv TFTP Service](./day-1-backup-srv-tftp.png)
+
+# Corp-R1 Baseline Backup
+The goal here is to make a backup of the approved baseline for the Corp-R1 router. This is so that I can run tests (found here: [test](../test/Day-1.md) that may affect the startup-config worry free, so that in the event of unwanted changes (or wanting to return back to the baseline), I can do so.
+
+The commands I ran via Corp-R1:
+```
+en
+Class26!
+copy start tftp
+10.10.10.10
+Corp-R1-baseline.cfg
+```
+
+Below is a screenshot of these commands being run.
+
+![Corp-R1 Baseline Backup](./day-1-router-baseline-backup.png)
