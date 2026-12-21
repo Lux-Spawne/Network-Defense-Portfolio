@@ -4,7 +4,7 @@
 This project documents my journey in building (and testing) a secure network. I built this to showcase the skills and knowledge I have learned thus far in my time in the Cybersecurity with AI Tools program at Per Scholas regarding networking.
 
 ## Topologies
-The topology images will showcase the logical view of the networks I build from days 1 to day 4. This allows the reader to see the chronological progress I will make on building the secure network in a visual format.
+The topology images will showcase the logical view of the networks I build from days 1 to day 4. This allows the reader to see the chronological progress I will make on building the secure network in a visual format. In the [topology folder](topology/) you can find images of the initial topology before device configurations if interested.
 
 <!--![Topology for Day 1](topology/Day-1.png)
 
