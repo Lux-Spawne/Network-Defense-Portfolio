@@ -6,11 +6,11 @@ This project documents my journey in building (and testing) a secure network. I 
 ## Topologies
 The topology images will showcase the logical view of the networks I build from days 1 to day 4. This allows the reader to see the chronological progress I will make on building the secure network in a visual format. In the [topology folder](topology/) you can find images of the initial topology before device configurations if interested.
 
-<!--![Topology for Day 1](topology/Day-1.png)
+![Topology for Day 1](topology/day-1-finished-topology.png)
 
 The topology depicted above is my day 1 build of the initial network. Day 1 purpose: setting up initial router configuration management and securing remote access.
 
-![Topology for Day 2](topology/Day-2.png)
+<!--![Topology for Day 2](topology/Day-2.png)
 
 The topology depicted above is my day 2 build of the network, adding: AAA-Srv, RADIUS-Srv and the Staff LAN on G0/0/1. Day 2 purpose: centralizing router logins and comparing a host firewall with a network ACL. Then writing, placing, and editing ACLs.
 
