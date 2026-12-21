@@ -39,13 +39,19 @@ hosts can reach inside), trying a stateless fix with an ACL, building a stateful
 - Switching on an intrusion prevention signature, and classification of the alerts I created
 
 ## How to Deploy / Reproduce
-See the [configurations](./configs/) folder for the respective command's/device's settings used on each day. (to-be-updated)
+See the [configurations](./configs/) folder for the respective command's/device's settings used on each day.
 
 Key Findings / Results
-See my list of [key findings](key-findings.md), broken down by each day. (to-be-updated)
+See my list of [key findings](key-findings.md), broken down by each day.
+
+Testing
+See my [test](./test/) folder for the different tests I ran, broken down by each day.
 
 ## What I Learned
-See my document containing [lessons learned](lessons-learned.md), broken down by each day. (to-be-updated)
+See my document containing [lessons learned](lessons-learned.md), broken down by each day.
 
 ## What I'd Improve
 This section will be used to note down things that I would improve in my thinking processes or handling of certain situations.
+
+### Day 1 - What I'd Improve
+When I came across the issue regarding linking files contained in folders other than the one I was working in, I should have just looked up how to fix it. While there isn't anything inherently wrong with trying out fixes on my own before looking for an answer, in the "real world", time is money. I should not have wasted time getting slightly irritated on trying to figure out alone what the issue was with my links. I know what I was looking for (which is half the battle) and in looking it up, was able to not only fix the issue link, but recall the formatting and use it elsewhere in my portfolio.
