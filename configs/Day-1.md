@@ -30,4 +30,4 @@ no shut
 end
 copy run start
 ```
-You can find a screenshot of the above configurations [here](./day-1-router-configs-initial).
+You can find a screenshot of the above configurations [here](./day-1-router-configs-initial.png).
