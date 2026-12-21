@@ -8,7 +8,7 @@ The topology images will showcase the logical view of the networks I build from 
 
 ![Topology for Day 1](topology/day-1-finished-topology.png)
 
-The topology depicted above is my day 1 build of the initial network. Day 1 purpose: setting up initial router configuration management and securing remote access.
+The topology depicted above is my day 1 build of the initial network. Day 1 purpose: setting up initial router configuration management, configuring the other devices, and securing remote access.
 
 <!--![Topology for Day 2](topology/Day-2.png)
 
