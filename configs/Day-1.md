@@ -15,3 +15,19 @@ This network will have:
 | Corp-SW | 2960 | Fa0/1 (to R1), Fa0/2, Fa0/3 | N/A |
 | Backup-Srv | Server-PT | Fa0 | 10.10.10.10/24, gateway 10.10.10.1; Services > TFTP *On* |
 | Admin-PC | PC-PT | Fa0 | 10.10.10.20/24, gateway 10.10.10.1 |
+
+# Initial Router Configurations
+Below are the initial configuration commands I ran on Corp-R1.
+```
+en
+conf t
+ho Corp-R1
+enable secret Class26!
+banner motd # Authorized Access Only! #
+int g0/0/0
+ip add 10.10.10.1 255.255.255.0
+no shut
+end
+copy run start
+```
+You can find a screenshot of the above configurations [here](./day-1-router-configs-initial).
