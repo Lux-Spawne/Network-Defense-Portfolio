@@ -1,5 +1,7 @@
-<!--
-•	What almost didn't work, and how did you figure out the fix?
-•	What assumption did you have going in that turned out to be wrong?
-•	If you explained this lesson to someone earlier in their journey, what would you tell them?
--->
+# Objective
+
+This document will contain things such as:
+
+•	What almost didn't work, and how I figured out the fix
+•	Assumption I had going in that turned out to be wrong
+•	If I explained this lesson to someone earlier in their journey, what would I tell them?
