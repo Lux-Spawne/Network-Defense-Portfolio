@@ -1,3 +1,3 @@
-<!--
-What did you discover or build? Include a screenshot or table.
--->
+# Overview
+
+This document will contain notes on things I discovered during the course of my project.
