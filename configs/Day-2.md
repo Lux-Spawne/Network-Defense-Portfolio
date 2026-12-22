@@ -28,7 +28,7 @@ no shut
 end
 ```
 
-![Corp-R1 Staff LAN Side](./day-2-staff-lan-connected.png)
+![Corp-R1 Staff LAN Side](./images/day-2-staff-lan-connected.png)
 
 # Setting Up Login Centralization with TACACS+ and RADIUS
 
@@ -49,7 +49,7 @@ Password: ``Tac26!``
 
 And then clicked **Add**.
 
-![AAA-Srv Configured](./day-2-aaa-srv-config.png)
+![AAA-Srv Configured](./images/day-2-aaa-srv-config.png)
 
 
 ## RADIUS-Srv
@@ -69,7 +69,7 @@ Password: ``Rad26!``
 
 And then clicked **Add**.
 
-![RADIUS-Srv Configured](./day-2-rad-srv-config.png)
+![RADIUS-Srv Configured](./images/day-2-rad-srv-config.png)
 
 ## Corp-R1
 On Corp-R1, I then ran the commands below.
@@ -88,7 +88,7 @@ radius-server host 10.10.10.12
 
 When I ran the ``radius-server host 10.10.10.12`` command, I got an error ``% Invalid input detected at '^' marker.``.
 
-![Error](./day-2-command-error.png)
+![Error](./images/day-2-command-error.png)
 
 I tried ``radius?`` and got the message ``% Unrecognized command``. Based on something I recalled from class, I tried running aaa new-model as it was mentioned that radius-server won't work until aaa is turned on via the aaa new-model command.  
 
@@ -117,4 +117,4 @@ address ipv4 10.10.10.12
 key radiuspa55
 ```
 
-![Error and the Fixed Commands](./day-2-corp-r1-troubleshooting-and-fix.png)
+![Error and the Fixed Commands](./images/day-2-corp-r1-troubleshooting-and-fix.png)
