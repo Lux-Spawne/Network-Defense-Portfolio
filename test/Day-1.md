@@ -206,7 +206,7 @@ The expected result of encrypted payloads is seen below (each packet looked like
 
 To show that telnet is no longer allowed, see below for an image showing that telnet access is now refused.
 
-![Telnet Denied](./day-1-telnet-refused)
+![Telnet Denied](./day-1-telnet-refused.png)
 
 
 _**This concludes the test for day 1**_
