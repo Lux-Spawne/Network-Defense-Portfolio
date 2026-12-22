@@ -159,3 +159,25 @@ end
 ```
 
 ![Configuring Telnet](./day-1-telnet-config.png)
+
+I then switched from ``Realtime`` to ``Simulation`` mode and edited filters to show only Telnet.
+From the Admin-PC's command prompt, I entered the commands below.
+
+```
+telnet 10.10.10.1
+admin
+Adm1n26!
+```
+
+![Connecting via Telnet](./day-1-telnet-connection.png)
+
+Looking at the packets and piecing them together, I can see both the username and password in plaintext (each letter was listed individually in their own telnet packet). I have pieced the username below for viewing. While I could do the same for the password, I believe showing the username in plaintext is sufficient to show that the telnet payload is **not** encrypted.
+
+Username in Plaintext
+![Username in Plaintext](./day-1-username-in-plaintext-pt1.png)
+![Username in Plaintext](./day-1-username-in-plaintext-pt2.png)
+![Username in Plaintext](./day-1-username-in-plaintext-pt3.png)
+![Username in Plaintext](./day-1-username-in-plaintext-pt4.png)
+![Username in Plaintext](./day-1-username-in-plaintext-pt5.png)
+
+_As Telnet is not the safe option for remote access, I switched to SSH after completion of this test_
