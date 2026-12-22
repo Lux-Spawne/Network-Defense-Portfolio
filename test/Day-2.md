@@ -119,6 +119,8 @@ Admin-PC to Backup-Srv and AAA-Srv Ping Tests
 | Admin-PC | ping 10.10.10.10 | Successful |
 | Admin-PC | ping 10.10.10.11 | Successful |
 
+![Ping Test Before Firewall Config](./images/day-2-ping-test-before-firewall.png)
+
 I wanted to see a host-based firewall in action, specifically denying the ability to ping the Backup server from the Admin-PC. To do this, I configured the settings below within the Backup-Srv's firewall.
 
 ## Rule 1
@@ -151,3 +153,13 @@ Remote Wildcard Mask: ``255.255.255.255``
 I then turned the firewall **On**.
 
 ![Backup-Srv Firewall Rules](./images/day-2-backup-srv-firewall.png)
+
+## Test
+Now that the Backup-Srv's firewall is configured, I proceeded with the below tests.
+
+| Device | Test Command | Result |
+| :---: | :---: | :---: |
+| Admin-PC | ping 10.10.10.10 | Failed |
+| Admin-PC | ping 10.10.10.11 | Successful |
+
+![Ping Test After Firewall Config](./images/day-2-ping-test-after-firewall.png)
