@@ -134,7 +134,7 @@ Remote IP: ``10.10.10.20``
 
 Remote Wildcard Mask: ``0.0.0.0``
 
-(Hit **Add**)
+_(Hit **Add**)_
 
 
 ## Rule 2
@@ -147,7 +147,7 @@ Remote IP: ``0.0.0.0``
 
 Remote Wildcard Mask: ``255.255.255.255``
 
-(Hit **Add**)
+_(Hit **Add**)_
 
 
 I then turned the firewall **On**.
@@ -171,8 +171,13 @@ localadmin
 Local26!
 en
 Class26!
+copy run tftp
+10.10.10.10
 ```
+_(Hit enter)_
 
 As we can see below, despite not being able to ping the Backup-Srv from the Admin-PC, I was still able to backup and access backups from the server.
 
 ![Corp-R1 Able to Backup to Backup-Srv](./images/day-2-backup-corp-r1-works.png)
+
+_Testing of a host-based firewall on ``Backup-Srv`` is complete. As it's not the best option in terms of firewall protections (see [key findings](../key-findings.md), I set the firewall to **Off**._
