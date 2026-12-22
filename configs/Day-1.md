@@ -68,3 +68,7 @@ Corp-R1-baseline.cfg
 Below is a screenshot of these commands being run.
 
 ![Corp-R1 Baseline Backup](./day-1-router-baseline-backup.png)
+
+We can now see the baseline backup file in the Backup-Srv TFTP list of files.
+
+![Baseline Backup File](./day-1-baseline-file.png)
