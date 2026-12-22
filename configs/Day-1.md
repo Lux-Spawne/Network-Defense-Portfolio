@@ -72,3 +72,5 @@ Below is a screenshot of these commands being run.
 We can now see the baseline backup file in the Backup-Srv TFTP list of files.
 
 ![Baseline Backup File](./day-1-baseline-file.png)
+
+# SSH for Remote Access Configuration
