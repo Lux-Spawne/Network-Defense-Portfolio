@@ -16,7 +16,7 @@ The new device additions to day 1:
 | Staff-PC | PC-PT | Staff-SW Fa0/2 | 10.10.20.10/24, gateway 10.10.20.1 |
 
 # Setting Up Staff LAN Connectivity
-Looking at the [day 2 topology](../Day-2.md) we can see that the link lights between the Staff-SW and Corp-R1 are down (red). To remedy this, I ran the below commands (or at least once I fixed the typo I did).
+Looking at the [day 2 topology](../topology/Day-2.md) we can see that the link lights between the Staff-SW and Corp-R1 are down (red). To remedy this, I ran the below commands (or at least once I fixed the typo I did).
 
 ```
 en
