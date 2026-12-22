@@ -92,8 +92,14 @@ Disasters happen. In this scenario, the configuration was erased.
 
 ```
 erase start
-reload
 ```
+(Hit enter)
+
+```
+reload
+n
+```
+(Hit enter)
 
 After the reboot
 
@@ -102,9 +108,18 @@ n
 ```
 
 As we can see, the router has no configurations: no banner motd, no password needed to enter privileged exec mode.
-![Router Configs Gone](./)
+![Router Configs Gone](./day-1-erased-router-config.png)
 
 To recover from the backup, I had to give ``G0/0/0`` its address back so that it could reach the backup server.
-![Router Interface Address Config](./)
+
+```
+en
+conf t
+int g0/0/0
+ip add 10.10.10.1 255.255.255.0
+no shut
+```
+
+![Router Interface Address Config](./day-1-router-int-config-restored.png)
 
 I then had to copy the baseline file I created earlier to the router's startup configuration.
