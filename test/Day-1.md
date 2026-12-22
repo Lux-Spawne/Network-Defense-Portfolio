@@ -11,7 +11,7 @@ To ensure basic connectivity of the devices, I pinged both Corp-R1 and the Backu
 
 Below is a screenshot of the successful pings from Admin-PC to Corp-R1 and the Backup-Srv
 
-![Admin-PC Pings](./day-1-admin-pc-pings.png)
+![Admin-PC Pings](./images/day-1-admin-pc-pings.png)
 
 # Configuration Management on a Router Tests
 
@@ -26,9 +26,9 @@ show start
 
 Below I have attached images of the output:
 
-![Corp-R1 Startup Config](./day-1-start-config1.png)
-![Corp-R1 Startup Config pt2](./day-1-start-config2.png)
-![Corp-R1 Startup Config pt2](./day-1-start-config3.png)
+![Corp-R1 Startup Config](./images/day-1-start-config1.png)
+![Corp-R1 Startup Config pt2](./images/day-1-start-config2.png)
+![Corp-R1 Startup Config pt2](./images/day-1-start-config3.png)
 
 # Simulating Drift
 
@@ -39,7 +39,7 @@ username hacker privilege 15 secret Gotcha1!
 no banner motd
 end
 ```
-![Drift Creation](./day-1-drift-creation.png)
+![Drift Creation](./images/day-1-drift-creation.png)
 
 To detect the drift, I compared the current configuration with the baseline configuration using the commands below.
 
@@ -49,7 +49,7 @@ show run
 ```
 
 Notice that the hacker username shows up in the running configuration. I also noticed that there was no banner motd in the running config. 
-![Hacker User Present](./day-1-hacker-user-present.png)
+![Hacker User Present](./images/day-1-hacker-user-present.png)
 
 Baseline
 ```
@@ -57,7 +57,7 @@ show start
 ```
 
 Notice that the banner motd is still present in the startup configuration. I also noticed that the hacker username was nowhere to be found in the startup config.
-![Banner MOTD Present](./day-1-start-banner-present.png)
+![Banner MOTD Present](./images/day-1-start-banner-present.png)
 
 # Baseline Restoration
 
@@ -77,14 +77,14 @@ Class26!
 ```
 
 Notice that the banner motd greets us as we log in again, just as it did before the drift occurred.
-![Banner MOTD Back](./day-1-baseline-banner.png)
+![Banner MOTD Back](./images/day-1-baseline-banner.png)
 
 ```
 show run
 ```
 
 Notice that like before, the hacker username is now gone from the running config.
-![No More Hacker User](./day-1-no-hacker.png)
+![No More Hacker User](./images/day-1-no-hacker.png)
 
 # Recovering From the Backup
 
@@ -108,7 +108,7 @@ n
 ```
 
 As we can see, the router has no configurations: no banner motd, no password needed to enter privileged exec mode.
-![Router Configs Gone](./day-1-erased-router-config.png)
+![Router Configs Gone](./images/day-1-erased-router-config.png)
 
 To recover from the backup, I had to give ``G0/0/0`` its address back so that it could reach the backup server.
 
@@ -120,7 +120,7 @@ ip add 10.10.10.1 255.255.255.0
 no shut
 ```
 
-![Router Interface Address Config](./day-1-router-int-config-restored.png)
+![Router Interface Address Config](./images/day-1-router-int-config-restored.png)
 
 I then had to copy the baseline file I created earlier to the router's startup configuration.
 
@@ -133,7 +133,7 @@ Corp-R1-baseline.cfg
 _(Hit enter)_
 
 Here we can see that the copying of the baseline configuration from the tftp server to the router was successful
-![Baseline Copied to Router](./day-1-baseline-copied.png)
+![Baseline Copied to Router](./images/day-1-baseline-copied.png)
 
 ```
 reload
@@ -142,7 +142,7 @@ n
 _(Hit enter)_
 
 Below, we now see the banner motd and that a password had to be entered to access privileged exec mode.
-![Reload with Baseline Restored](./day-1-reload-successful.png)
+![Reload with Baseline Restored](./images/day-1-reload-successful.png)
 
 # Testing Telnet for Remote Access
 I wanted to see what Telnet would look like with a local user. To set this up, I ran the commands below on Corp-R1.
@@ -158,7 +158,7 @@ transport input telnet
 end
 ```
 
-![Configuring Telnet](./day-1-telnet-config.png)
+![Configuring Telnet](./images/day-1-telnet-config.png)
 
 I then switched from ``Realtime`` to ``Simulation`` mode and edited filters to show only Telnet.
 From the Admin-PC's command prompt, I entered the commands below.
@@ -169,21 +169,21 @@ admin
 Adm1n26!
 ```
 
-![Connecting via Telnet](./day-1-telnet-connection.png)
+![Connecting via Telnet](./images/day-1-telnet-connection.png)
 
 Looking at the packets and piecing them together, I can see both the username and password in plaintext (each letter was listed individually in their own telnet packet). I have pieced the username below for viewing. While I could do the same for the password, I believe showing the username in plaintext is sufficient to show that the telnet payload is **not** encrypted.
 
 Username in Plaintext
 
-![Username in Plaintext](./day-1-username-in-plaintext-pt1.png)
+![Username in Plaintext](./images/day-1-username-in-plaintext-pt1.png)
 
-![Username in Plaintext](./day-1-username-in-plaintext-pt2.png)
+![Username in Plaintext](./images/day-1-username-in-plaintext-pt2.png)
 
-![Username in Plaintext](./day-1-username-in-plaintext-pt3.png)
+![Username in Plaintext](./images/day-1-username-in-plaintext-pt3.png)
 
-![Username in Plaintext](./day-1-username-in-plaintext-pt4.png)
+![Username in Plaintext](./images/day-1-username-in-plaintext-pt4.png)
 
-![Username in Plaintext](./day-1-username-in-plaintext-pt5.png)
+![Username in Plaintext](./images/day-1-username-in-plaintext-pt5.png)
 
 As Telnet is not the safe option for remote access, I switched to SSH after completion of this test (see the [day 1 config file](../configs/Day-1.md))
 
@@ -198,15 +198,15 @@ ssh -l admin 10.10.10.1
 Adm1n26!
 ```
 
-![SSH Access to Corp-R1](./day-1-ssh-access-success.png)
+![SSH Access to Corp-R1](./images/day-1-ssh-access-success.png)
 
 The expected result of encrypted payloads is seen below (each packet looked like this, so to save space I've only included the one image below).
 
-![SSH Payload](./day-1-ssh-payload.png)
+![SSH Payload](./images/day-1-ssh-payload.png)
 
 To show that telnet is no longer allowed, see below for an image showing that telnet access is now refused.
 
-![Telnet Denied](./day-1-telnet-refused.png)
+![Telnet Denied](./images/day-1-telnet-refused.png)
 
 
 _**This concludes the test for day 1**_
