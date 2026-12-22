@@ -24,10 +24,11 @@ As expected, access was denied until the correct password was entered.
 
 ![Access Denied Wrong Password](./images/day-2-tacacs-wrong-pass.png)
 
-Out of curiosity, I wanted to see if the ``localadmin`` account would be able to log in, so I ran the command below.
+Out of curiosity, I wanted to see if the ``localadmin`` account would be able to log in, so I ran the commands below.
 
 ```
 ssh -l localadmin 10.10.10.1
+Local26!
 ```
 
 Since the AAA-Srv's AAA service is **On**, I was not able to login with this username.
@@ -41,7 +42,12 @@ To do this, on the ``AAA-Srv`` I set the AAA service to **Off**.
 
 ![AAA Service Off](./images/day-2-aaa-service-off.png)
 
-I then ran the command below:
+I then ran the commands below:
 ```
 ssh -l localadmin 10.10.10.1
+Local26!
 ```
+
+With the AAA service **Off**, I was now able to access Corp-R1 via the ``localadmin`` user.
+
+![Localadmin Login Success](./images/day-2-localadmin-login-success.png)
