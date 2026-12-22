@@ -79,7 +79,8 @@ After seeing how telnet payloads are not encrypted (see the [day 2 test file](..
 
 ```
 en
-conf
+Class26!
+conf t
 ip domain-name luxspawnecorp.local
 crypto key generate rsa
 2048
