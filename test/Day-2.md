@@ -163,3 +163,16 @@ Now that the Backup-Srv's firewall is configured, I proceeded with the below tes
 | Admin-PC | ping 10.10.10.11 | Successful |
 
 ![Ping Test After Firewall Config](./images/day-2-ping-test-after-firewall.png)
+
+Out of curiosity, I wanted to see if accessing the backups was still possible from Corp-R1, as this would be important to still have access to in case of an emergency. I ran the commands below.
+
+```
+localadmin
+Local26!
+en
+Class26!
+```
+
+As we can see below, despite not being able to ping the Backup-Srv from the Admin-PC, I was still able to backup and access backups from the server.
+
+![Corp-R1 Able to Backup to Backup-Srv](./images/day-2-backup-corp-r1-works.png)
