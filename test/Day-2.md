@@ -121,7 +121,7 @@ Admin-PC to Backup-Srv and AAA-Srv Ping Tests
 
 I wanted to see a host-based firewall in action, specifically denying the ability to ping the Backup server from the Admin-PC. To do this, I configured the settings below within the Backup-Srv's firewall.
 
-Rule 1
+## Rule 1
 
 
 Action: **Deny**
@@ -135,7 +135,7 @@ Remote Wildcard Mask: ``0.0.0.0``
 (Hit **Add**)
 
 
-Rule 2
+## Rule 2
 
 Action: **Allow**
 
