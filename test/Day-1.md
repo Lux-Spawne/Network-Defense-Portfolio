@@ -58,3 +58,30 @@ show start
 
 Notice that the banner motd is still present in the startup configuration. I also noticed that the hacker username was nowhere to be found in the startup config.
 ![Banner MOTD Present](./day-1-start-banner-present.png)
+
+# Baseline Restoration
+
+In the event of an unauthorized user like in this scenario, we can reload the router to restore back to baseline.
+
+```
+reload
+n
+```
+(Hit enter)
+
+After the reboot
+
+```
+en
+Class26!
+```
+
+Notice that the banner motd greets us as we log in again, just as it did before the drift occurred.
+![Banner MOTD Back](./day-1-baseline-banner.png)
+
+```
+show run
+```
+
+Notice that like before, the hacker username is now gone from the running config.
+![No More Hacker User](./day-1-no-hacker.png)
