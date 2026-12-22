@@ -51,3 +51,62 @@ Local26!
 With the AAA service **Off**, I was now able to access Corp-R1 via the ``localadmin`` user.
 
 ![Localadmin Login Success](./images/day-2-localadmin-login-success.png)
+
+I then set the AAA-Srv AAA service back to **On**.
+
+## RADIUS Testing
+Lastly, I wanted to test out logging in after switching over to RADIUS. To do this, I first needed to go into ``Corp-R1`` and switch from TACACS+ to RADIUS using the commands below.
+
+```
+localadmin
+Local26!
+en
+Class26!
+conf t
+aaa authentication login VTY-LOGIN group radius local
+end
+```
+
+![Corp-R1 Radius Config](./images/day-2-radius-local.png)
+
+Then to test access, I ran the command below from the Admin-PC command prompt.
+
+```
+ssh -l radadmin 10.10.10.1
+Rad26!
+```
+
+As expected, I was able to successfully access Corp-R1 via the ``radadmin`` user.
+
+![Radadmin Login Success](./images/day-2-radadmin-success.png)
+
+To see whether or not ``tacadmin`` still worked, I then entered the command below.
+
+```
+ssh -l tacadmin 10.10.10.1
+Tac26!
+```
+
+As expected, after switching to RADIUS, the tacadmin user no longer granted us access.
+
+![Tacadmin Login Fail](./images/day-2-tacadmin-fail.png)
+
+# Back to TACACS+ with Accounting
+After completing the tests above, I wanted to use TACACS+, as it offers full packet encryption. RADIUS on the other hand only encrypts the password in the access-request packet.
+
+To do this, I ran the following commands.
+
+```
+conf t
+aaa authentication login VTY-LOGIN group tacacs+ local
+```
+
+I also wanted to include accounting, so I ran the commands below.
+
+```
+aaa accounting exec default start-stop group tacacs+
+end
+```
+
+![TACACS+ restored and Accounting Enabled](./images/day-2-tacacs-and-accounting.png)
+
