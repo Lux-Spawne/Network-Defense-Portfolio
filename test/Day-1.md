@@ -143,3 +143,19 @@ _(Hit enter)_
 
 Below, we now see the banner motd and that a password had to be entered to access privileged exec mode.
 ![Reload with Baseline Restored](./day-1-reload-successful.png)
+
+# Testing Telnet for Remote Access
+I wanted to see what Telnet would look like with a local user. To set this up, I ran the commands below on Corp-R1.
+
+```
+en
+Class26!
+conf t
+user admin sec Adm1n26!
+line vty 0 4
+login local
+transport input telnet
+end
+```
+
+![Configuring Telnet](./day-1-telnet-config.png)
