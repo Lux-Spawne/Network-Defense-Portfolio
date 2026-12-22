@@ -74,3 +74,14 @@ We can now see the baseline backup file in the Backup-Srv TFTP list of files.
 ![Baseline Backup File](./day-1-baseline-file.png)
 
 # SSH for Remote Access Configuration
+
+After seeing how telnet payloads are not encrypted (see the [day 2 test file](../test/Day-1.md)), allowing for us to see the login details in plaintext, I decided to configure SSH on Corp-R1.
+
+```
+ip domain-name luxspawnecorp.local
+crypto key generate rsa
+2048
+ip ssh version 2
+line vty 0 4
+transport input ssh
+```
