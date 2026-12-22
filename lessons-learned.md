@@ -11,3 +11,6 @@ I initially had an interesting time in linking to files in other folders. In the
 
 # Server Host-Based Firewall Learnings - Day 2
 While trying to run a [day 2 test](./test/Day-2.md#test), I was trying to show how the ``Admin-PC`` was able to ping the ``AAA-Srv``, but not the ``Backup-Srv`` due to me configuring a host-based firewall on the ``Backup-Srv`` that denied **ICMP** from the ``Admin-PC``. Despite having the [correct settings and rules applied](./test/images/day-2-backup-srv-firewall.png), I was still able to **ping** the ``Backup-Srv``, even though I was not supposed to. I first tried toggling the firewall **On** and **Off**, making sure to forward time a bit, before running the **ping** test again. No luck. I then clicked on **Rule 1** and then **Save**. I did the same for **Rule 2**. After that, I tried the **ping** test again, and it worked as it was initially expected to.
+
+## GitHub Learnings - Day 2
+In hindsight, I should have made an ``images`` folder for each of the main folders sooner. Having these ``images`` folders cleans up the appearance of the files, making it easier for others to navigate the documents I have. As I had waited until the middle of inputting day 2 of my project, I had a decent amount of file moving and fixing of broken links to go through before I could continue updating the project with new information/findings. 
