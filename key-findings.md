@@ -1,3 +1,41 @@
 # Overview
 
 This document will contain notes on things I discovered during the course of my project.
+
+# Day 1 Findings
+
+Out of curiosity, I decided to look into shortened router configuration commands, as well as commands (in general) that would have been useful during this day 1 portion of my project.
+
+One command that would have been useful (when showcasing the unauthorized account) was:
+```
+show run | include user
+```
+
+This would have made the rogue account stand out more and simpler in terms of grabbing a screenshot for evidence of it being present as well as after it was removed.
+
+Some commands I already knew I could shorten, however there were some I was unaware of how to shorten, and for others I could have shortened them even more. A list of some handy ones I can keep in mind for next time is below.
+
+reload
+```
+rel
+```
+
+enable secret
+```
+en sec
+```
+
+show run
+```
+sh run
+```
+
+show start
+```
+sh start
+```
+
+show run | include user
+```
+sh ru | i user
+```
