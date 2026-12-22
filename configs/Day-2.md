@@ -47,6 +47,7 @@ Password: ``Tac26!``
 
 And then clicked **Add**.
 
+![AAA-Srv Configured](./day-2-aaa-srv-config.png)
 
 
 Then, after setting up the IP address for the RADIUS-Srv, I set the AAA service to ``On`` and then added in the following ``Network Configuration`` settings below.
@@ -64,3 +65,5 @@ Username: ``radadmin``
 Password: ``Rad26!``
 
 And then clicked **Add**.
+
+![RADIUS-Srv Configured](./day-2-rad-srv-config.png)
