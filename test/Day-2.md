@@ -16,10 +16,32 @@ I also wanted to be sure that if a wrong password was entered, that it would cor
 
 ```
 ssh -l tacadmin 10.10.10.1
-localadmin
+randompassword
 Tac26!
 ```
 
 As expected, access was denied until the correct password was entered.
 
 ![Access Denied Wrong Password](./images/day-2-tacacs-wrong-pass.png)
+
+Out of curiosity, I wanted to see if the ``localadmin`` account would be able to log in, so I ran the command below.
+
+```
+ssh -l localadmin 10.10.10.1
+```
+
+Since the AAA-Srv's AAA service is **On**, I was not able to login with this username.
+
+![Localadmin Login Fail](./images/day-2-localadmin-login-fail.png)
+
+## Testing the Fallback
+I wanted to see if I could still remotely login to the centralized servers if for some reason AAA was turned off.
+
+To do this, on the ``AAA-Srv`` I set the AAA service to **Off**.
+
+![AAA Service Off](./images/day-2-aaa-service-off.png)
+
+I then ran the command below:
+```
+ssh -l localadmin 10.10.10.1
+```
