@@ -47,6 +47,9 @@ See my list of [key findings](key-findings.md), broken down by each day.
 Testing
 See my [test](./test/) folder for the different tests I ran, broken down by each day.
 
+Packet Tracer File
+See the [packet tracer](./packet-tracers) folder for the actual packet tracers, broken down by each day
+
 ## What I Learned
 See my document containing [lessons learned](lessons-learned.md), broken down by each day.
 
