@@ -30,3 +30,19 @@ end
 
 ![Corp-R1 Staff LAN Side](./day-2-staff-lan-connected.png)
 
+# Setting Up Login Centralization with TACACS+ and RADIUS
+First, after setting up the IP addresses for the servers, I set the AAA service to ``On`` and then added in the following ``Network Configuration`` settings below.
+
+Client Name: ``Corp-R1``
+Client IP: ``10.10.10.1``
+Secret: ``tacacspa55``
+Server Type: ``Tacacs``
+
+And then clicked **Add**.
+
+In the ``User Setup`` settings, I entered the following:
+
+Username: ``tacadmin``
+Password: ``Tac26!``
+
+And then clicked **Add**.
