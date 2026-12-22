@@ -93,13 +93,13 @@ Disasters happen. In this scenario, the configuration was erased.
 ```
 erase start
 ```
-(Hit enter)
+_(Hit enter)_
 
 ```
 reload
 n
 ```
-(Hit enter)
+_(Hit enter)_
 
 After the reboot
 
@@ -123,3 +123,23 @@ no shut
 ![Router Interface Address Config](./day-1-router-int-config-restored.png)
 
 I then had to copy the baseline file I created earlier to the router's startup configuration.
+
+```
+end
+copy tftp start
+10.10.10.10
+Corp-R1-baseline.cfg
+```
+_(Hit enter)_
+
+Here we can see that the copying of the baseline configuration from the tftp server to the router was successful
+![Baseline Copied to Router](./day-1-baseline-copied.png)
+
+```
+reload
+n
+```
+_(Hit enter)_
+
+Below, we now see the banner motd and that a password had to be entered to access privileged exec mode.
+![Reload with Baseline Restored](./day-1-reload-successful.png)
