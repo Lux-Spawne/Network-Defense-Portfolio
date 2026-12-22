@@ -39,3 +39,5 @@ show run | include user
 ```
 sh ru | i user
 ```
+
+I also figured out on my own that I can in fact make the hyperlinks I create in files jump to where I want in another folder and file. For example, in my ``/test/Day-1.md``, I wanted to make a hyperlink to a section of my ``/configs/Day-1.md`` that it related to. I simply modified the end of the link I had created with ``Day-1.md#testing-telnet-for-remote-access`` and now the link jumps to the desired section for the reader's ease of use.
