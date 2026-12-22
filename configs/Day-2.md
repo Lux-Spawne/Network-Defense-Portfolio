@@ -31,6 +31,8 @@ end
 ![Corp-R1 Staff LAN Side](./day-2-staff-lan-connected.png)
 
 # Setting Up Login Centralization with TACACS+ and RADIUS
+
+## AAA-Srv
 First, after setting up the IP address for the AAA-Srv, I set the AAA service to ``On`` and then added in the following ``Network Configuration`` settings below.
 
 Client Name: ``Corp-R1``
@@ -50,6 +52,7 @@ And then clicked **Add**.
 ![AAA-Srv Configured](./day-2-aaa-srv-config.png)
 
 
+## RADIUS-Srv
 Then, after setting up the IP address for the RADIUS-Srv, I set the AAA service to ``On`` and then added in the following ``Network Configuration`` settings below.
 
 Client Name: ``Corp-R1``
@@ -67,3 +70,22 @@ Password: ``Rad26!``
 And then clicked **Add**.
 
 ![RADIUS-Srv Configured](./day-2-rad-srv-config.png)
+
+## Corp-R1
+On Corp-R1, I then ran the commands below.
+
+```
+en
+Class26!
+conf t
+username localadmin secret Local26!
+tacacs-server host 10.10.10.11
+tacacs-server key tacacspa55
+radius-server host 10.10.10.12
+```
+
+When I ran the ``radius-server host 10.10.10.12`` command, I got an error ``% Invalid input detected at '^' marker.``.
+
+![Error](./day-2-command-error.png)
+
+
