@@ -185,4 +185,28 @@ Username in Plaintext
 
 ![Username in Plaintext](./day-1-username-in-plaintext-pt5.png)
 
-_As Telnet is not the safe option for remote access, I switched to SSH after completion of this test_
+As Telnet is not the safe option for remote access, I switched to SSH after completion of this test (see the [day 1 config file](../configs/Day-1.md))
+
+# Testing the Newly Configured SSH 
+I wanted to see how the SSH payloads compared to that of Telnet. 
+
+I switched from ``Realtime`` to ``Simulation`` mode and edited filters to show only SSH.
+From the Admin-PC's command prompt, I entered the commands below.
+
+```
+ssh -l admin 10.10.10.1
+Adm1n26!
+```
+
+![SSH Access to Corp-R1](./day-1-ssh-access-success.png)
+
+The expected result of encrypted payloads is seen below (each packet looked like this, so to save space I've only included the one image below).
+
+![SSH Payload](./day-1-ssh-payload.png)
+
+To show that telnet is no longer allowed, see below for an image showing that telnet access is now refused.
+
+![Telnet Denied](./day-1-telnet-refused)
+
+
+_**This concludes the test for day 1**_
