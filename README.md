@@ -10,11 +10,11 @@ The topology images will showcase the logical view of the networks I build from 
 
 The topology depicted above is my day 1 build of the initial network. Day 1 purpose: setting up initial router configuration management, configuring the other devices, and securing remote access.
 
-<!--![Topology for Day 2](topology/Day-2.png)
+![Topology for Day 2](topology/day-2-finished-topology.png)
 
 The topology depicted above is my day 2 build of the network, adding: AAA-Srv, RADIUS-Srv and the Staff LAN on G0/0/1. Day 2 purpose: centralizing router logins and comparing a host firewall with a network ACL. Then writing, placing, and editing ACLs.
 
-![Topology for Day 3](topology/Day-3.png)
+<!--![Topology for Day 3](topology/Day-3.png)
 
 The topology depicted above is my day 3 build of the network, adding: an Edge-FW between Corp-R1 and an outside network with a web server and an attacker PC. Day 3 purpose: seeing the danger (outside
 hosts can reach inside), trying a stateless fix with an ACL, building a stateful zone-based policy (ZPF) firewall, then publishing one inside server to the outside (for testing purposes).
