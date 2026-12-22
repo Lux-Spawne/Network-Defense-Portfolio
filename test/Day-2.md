@@ -110,3 +110,12 @@ end
 
 ![TACACS+ restored and Accounting Enabled](./images/day-2-tacacs-and-accounting.png)
 
+# Host-Based Firewall Testing
+
+Admin-PC to Backup-Srv and AAA-Srv Ping Test
+
+| Device | Test Command | Result |
+| :---: | :---: | :---: |
+| Admin-PC | ping 10.10.10.10 | Successful |
+| Admin-PC | ping 10.10.10.11 | Successful |
+
