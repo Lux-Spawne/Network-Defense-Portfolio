@@ -85,3 +85,26 @@ show run
 
 Notice that like before, the hacker username is now gone from the running config.
 ![No More Hacker User](./day-1-no-hacker.png)
+
+# Recovering From the Backup
+
+Disasters happen. In this scenario, the configuration was erased.
+
+```
+erase start
+reload
+```
+
+After the reboot
+
+```
+n
+```
+
+As we can see, the router has no configurations: no banner motd, no password needed to enter privileged exec mode.
+![Router Configs Gone](./)
+
+To recover from the backup, I had to give ``G0/0/0`` its address back so that it could reach the backup server.
+![Router Interface Address Config](./)
+
+I then had to copy the baseline file I created earlier to the router's startup configuration.
