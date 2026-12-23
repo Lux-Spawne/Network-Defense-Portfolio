@@ -41,13 +41,13 @@ hosts can reach inside), trying a stateless fix with an ACL, building a stateful
 ## How to Deploy / Reproduce
 See the [configurations](./configs/) folder for the respective command's/device's settings used on for each phase.
 
-Key Findings / Results
+### Key Findings / Results
 See my list of [key findings](key-findings.md), broken down by each phase.
 
-Testing
+### Testing
 See my [test](./test/) folder for the different tests I ran, broken down by each phase.
 
-Packet Tracer File
+### Packet Tracer File
 See the [packet tracer](./packet-tracers) folder for the actual packet tracers, broken down by each phase.
 
 ## What I Learned
