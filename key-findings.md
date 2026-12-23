@@ -44,3 +44,5 @@ I also figured out on my own that I can in fact make the hyperlinks I create in 
 
 # Day 2 Findings
 While going through the [Backup-Srv firewall config tests](./test/Day-2.md#test), I found that instead of using **Add** (which I left in the test document as a learning experience example), I should have used the **Save** button. When I used the **Add** button, it added the rules into the table, but did not actually save them, which allowed me to still be able to ping the ``Backup-Srv`` from the ``Admin-PC`` even though it should not have.
+
+Regarding using a [host-based firewall](./test/Day-2.md#test), it's not ideal as the firewall only protected the ``Backup-Srv``. Considering that there are more devices that need to be protected, using a router ACL would help in protecting many hosts.
