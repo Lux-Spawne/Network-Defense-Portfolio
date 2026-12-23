@@ -1,5 +1,5 @@
 # Overview
-This document contains tests I ran for the Day 1 network.
+This document contains tests I ran for the phase 1 network.
 
 # Connectivity Test
 To ensure basic connectivity of the devices, I pinged both Corp-R1 and the Backup-Srv from the Admin-PC
@@ -209,4 +209,4 @@ To show that telnet is no longer allowed, see below for an image showing that te
 ![Telnet Denied](./images/day-1-telnet-refused.png)
 
 
-_**This concludes the test for day 1**_
+_**This concludes the test for phase 1**_
