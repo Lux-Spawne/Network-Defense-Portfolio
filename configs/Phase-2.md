@@ -16,7 +16,7 @@ The new device additions to day 1:
 | Staff-PC | PC-PT | Staff-SW Fa0/2 | 10.10.20.10/24, gateway 10.10.20.1 |
 
 # Setting Up Staff LAN Connectivity
-Looking at the [phase 2 topology](../topology/Day-2.md) we can see that the link lights between the Staff-SW and Corp-R1 are down (red). To remedy this, I ran the below commands (or at least once I fixed the typo I did).
+Looking at the [phase 2 topology](../topology/Phase-2.md) we can see that the link lights between the Staff-SW and Corp-R1 are down (red). To remedy this, I ran the below commands (or at least once I fixed the typo I did).
 
 ```
 en
@@ -28,7 +28,7 @@ no shut
 end
 ```
 
-![Corp-R1 Staff LAN Side](./images/day-2-staff-lan-connected.png)
+![Corp-R1 Staff LAN Side](./images/phase-2-staff-lan-connected.png)
 
 # Setting Up Login Centralization with TACACS+ and RADIUS
 
@@ -49,7 +49,7 @@ Password: ``Tac26!``
 
 And then clicked **Add**.
 
-![AAA-Srv Configured](./images/day-2-aaa-srv-config.png)
+![AAA-Srv Configured](./images/phase-2-aaa-srv-config.png)
 
 
 ## RADIUS-Srv
@@ -69,7 +69,7 @@ Password: ``Rad26!``
 
 And then clicked **Add**.
 
-![RADIUS-Srv Configured](./images/day-2-rad-srv-config.png)
+![RADIUS-Srv Configured](./images/phase-2-rad-srv-config.png)
 
 ## Corp-R1
 On Corp-R1, I then ran the commands below.
@@ -88,7 +88,7 @@ radius-server host 10.10.10.12
 
 When I ran the ``radius-server host 10.10.10.12`` command, I got an error ``% Invalid input detected at '^' marker.``.
 
-![Error](./images/day-2-command-error.png)
+![Error](./images/phase-2-command-error.png)
 
 I tried ``radius?`` and got the message ``% Unrecognized command``. Based on something I recalled from class, I tried running aaa new-model as it was mentioned that radius-server won't work until aaa is turned on via the aaa new-model command.  
 
@@ -117,7 +117,7 @@ address ipv4 10.10.10.12
 key radiuspa55
 ```
 
-![Error and the Fixed Commands](./images/day-2-corp-r1-troubleshooting-and-fix.png)
+![Error and the Fixed Commands](./images/phase-2-corp-r1-troubleshooting-and-fix.png)
 
 # Setting up a Standard ACL and VTY Access-Class
 
