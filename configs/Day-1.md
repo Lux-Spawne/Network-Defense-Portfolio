@@ -1,6 +1,6 @@
 # Topology Overview
 
-For day 1 today, I will be creating "Lux-Spawne Corp", a singular subnet.
+For phase 1 today, I will be creating "Lux-Spawne Corp", a singular subnet.
 This network will have:
 - An ISR4331 router
 - A 2960-24TT switch
@@ -40,7 +40,7 @@ The default gateway (Corp-R1) was set as 10.10.10.1
 I also changed the display name to "Admin-PC".
 Below is a screenshot of these configurations.
 
-![Day 1 Admin-PC Configs](./images/day-1-admin-pc-config.png)
+![Phase 1 Admin-PC Configs](./images/day-1-admin-pc-config.png)
 
 # Backup-Srv Configurations
 I applied a static IP address to the Backup-Srv: an ipv4 10.10.10.10 with a subnet mask of 255.255.255.0
@@ -50,8 +50,8 @@ The default gateway (Corp-R1) was set as 10.10.10.1
 I set the display name to Backup-Srv and I also went into the services to turn TFTP *on*.
 Below are screenshots of these configurations.
 
-![Day 1 Backup-Srv Configs](./images/day-1-backup-srv-config.png)
-![Day 1 Backup-Srv TFTP Service](./images/day-1-backup-srv-tftp.png)
+![Phase 1 Backup-Srv Configs](./images/day-1-backup-srv-config.png)
+![Phase 1 Backup-Srv TFTP Service](./images/day-1-backup-srv-tftp.png)
 
 # Corp-R1 Baseline Backup
 The goal here is to make a backup of the approved baseline for the Corp-R1 router. This is so that I can run tests (found here: [test](../test/Day-1.md) that may affect the startup-config worry free, so that in the event of unwanted changes (or wanting to return back to the baseline), I can do so.
@@ -75,7 +75,7 @@ We can now see the baseline backup file in the Backup-Srv TFTP list of files.
 
 # SSH for Remote Access Configuration
 
-After seeing how telnet payloads are not encrypted (see the [day 2 test file](../test/Day-1.md#testing-telnet-for-remote-access)), allowing for us to see the login details in plaintext, I decided to configure SSH on Corp-R1.
+After seeing how telnet payloads are not encrypted (see the [phase 2 test file](../test/Day-1.md#testing-telnet-for-remote-access)), allowing for us to see the login details in plaintext, I decided to configure SSH on Corp-R1.
 
 ```
 en
@@ -93,4 +93,4 @@ end
 ![SSH Configured](./images/day-1-ssh-configured.png)
 
 
-_**This completes day 1 configurations**_
+_**This completes phase 1 configurations**_
