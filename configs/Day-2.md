@@ -118,3 +118,6 @@ key radiuspa55
 ```
 
 ![Error and the Fixed Commands](./images/day-2-corp-r1-troubleshooting-and-fix.png)
+
+# Setting up a Standard ACL and VTY Access-Class
+
