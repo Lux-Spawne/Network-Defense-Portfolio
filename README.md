@@ -6,11 +6,11 @@ This project documents my journey in building (and testing) a secure network. I 
 ## Topologies
 The topology images will showcase the logical view of the networks I build from phase 1 to phase 4. This allows the reader to see the chronological progress I will make on building the secure network in a visual format. In the [topology folder](topology/) you can find images of the initial topology before device configurations if interested (broken up by phase).
 
-![Topology for phase 1](topology/images/day-1-finished-topology.png)
+![Topology for Phase 1](topology/images/phase-1-finished-topology.png)
 
 The topology depicted above is my phase 1 build of the initial network. Phase 1 purpose: setting up initial router configuration management, configuring the other devices, and securing remote access.
 
-![Topology for phase 2](topology/images/day-2-finished-topology.png)
+![Topology for Phase 2](topology/images/phase-2-finished-topology.png)
 
 The topology depicted above is my phase 2 build of the network, adding: AAA-Srv, RADIUS-Srv and the Staff LAN on G0/0/1. Phase 2 purpose: centralizing router logins and comparing a host firewall with a network ACL. Then writing, placing, and editing ACLs.
 
