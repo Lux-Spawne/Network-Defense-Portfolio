@@ -1,5 +1,5 @@
 # Overview
-This file contains tests that I ran for the day 2 portion of my project.
+This file contains tests that I ran for the phase 2 portion of my project.
 
 # Testing the Server
 To see that TACACS+ access is working from the admin computer, I ran the command below.
