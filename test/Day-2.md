@@ -180,4 +180,4 @@ As we can see below, despite not being able to ping the Backup-Srv from the Admi
 
 ![Corp-R1 Able to Backup to Backup-Srv](./images/day-2-backup-corp-r1-works.png)
 
-_Testing of a host-based firewall on ``Backup-Srv`` is complete. As it's not the best option in terms of firewall protections (see [key findings](../key-findings.md), I set the firewall to **Off**._
+_Testing of a host-based firewall on ``Backup-Srv`` is complete. As it's not the best option in terms of firewall protections (see [key findings](../key-findings.md#day-2-findings), I set the firewall to **Off**._
